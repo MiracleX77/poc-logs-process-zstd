@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS pos_sales (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    sale_id VARCHAR(100) UNIQUE NOT NULL,
+    amount DECIMAL(10, 2) NOT NULL,
+    customer_id VARCHAR(100),
+    source_file VARCHAR(500),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

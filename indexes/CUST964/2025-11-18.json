@@ -1,0 +1,45 @@
+{
+  "customer_id": "CUST964",
+  "date": "2025-11-18",
+  "last_updated": "2025-11-18T17:18:34+07:00",
+  "files": {
+    "170559.json.zst_171834": {
+      "file_name": "170559.json.zst",
+      "processed_at": "2025-11-18T17:18:34+07:00",
+      "record_count": 10,
+      "sale_ids": [
+        "SALE546937",
+        "SALE197996",
+        "SALE042040",
+        "SALE908147",
+        "SALE456673",
+        "SALE517072",
+        "SALE207337",
+        "SALE152678",
+        "SALE213693",
+        "SALE240833"
+      ],
+      "request_id": "646e684d-de45-4e25-929d-ae3cefb0ae39"
+    },
+    "171010.json.zst_171729": {
+      "file_name": "171010.json.zst",
+      "processed_at": "2025-11-18T17:17:29+07:00",
+      "record_count": 10,
+      "sale_ids": [
+        "SALE422344",
+        "SALE344445",
+        "SALE507915",
+        "SALE276943",
+        "SALE150487",
+        "SALE958472",
+        "SALE281165",
+        "SALE588117",
+        "SALE180980",
+        "SALE567549"
+      ],
+      "request_id": "636e684d-de45-4e25-929d-ae3cefb0ae39"
+    }
+  },
+  "total_files": 2,
+  "total_records": 20
+}

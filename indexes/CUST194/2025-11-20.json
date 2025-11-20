@@ -1,0 +1,27 @@
+{
+  "customer_id": "CUST194",
+  "date": "2025-11-20",
+  "last_updated": "2025-11-20T09:54:49+07:00",
+  "files": {
+    "094820.json.zst_095449": {
+      "file_name": "094820.json.zst",
+      "processed_at": "2025-11-20T09:54:49+07:00",
+      "record_count": 10,
+      "sale_ids": [
+        "SALE880199",
+        "SALE212580",
+        "SALE604006",
+        "SALE205631",
+        "SALE252691",
+        "SALE609023",
+        "SALE870437",
+        "SALE181370",
+        "SALE499529",
+        "SALE039659"
+      ],
+      "request_id": "1cb47a34-d64a-4ba9-a035-7faa517ffe2c"
+    }
+  },
+  "total_files": 1,
+  "total_records": 10
+}
